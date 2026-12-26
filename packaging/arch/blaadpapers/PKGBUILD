@@ -37,12 +37,11 @@ makedepends=(
 optdepends=(
     "org.freedesktop.secrets: storing API keys"
 )
-options=("!lto") # TODO Fix !lto option
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
 b2sums=("176a764bb78c27cc0e5fbfd5c2207e17611126ab53c7f41ddf340c671fc15c5b7785ead7afc01b79ca3773f6b907e23c31c9f0f2ceb5f232d41dd42bf2a66725")
 
 build() {
-    cmake -B "build" -S "BlaadPapers-$pkgver" -G Ninja -DCMAKE_BUILD_TYPE=None -Wno-dev
+    cmake -B "build" -S "BlaadPapers-$pkgver" -G Ninja -DCMAKE_BUILD_TYPE=None
     cmake --build "build"
 
     for size in 16 22 24 32 36 48 64 72 96 128 256 512; do

@@ -9,9 +9,9 @@ project(BlaadPapers
 set(CMAKE_CXX_STANDARD 26)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+add_subdirectory(shared)
 add_subdirectory(cli)
 add_subdirectory(gui)
-add_subdirectory(shared)
 
 if(WIN32)
     add_subdirectory(packaging/windows)

@@ -38,7 +38,6 @@ makedepends=(
 optdepends=(
     "org.freedesktop.secrets: storing API keys"
 )
-options=("!lto") # TODO Fix !lto option
 provides=("${pkgname%-git}")
 conflicts=("${pkgname%-git}")
 source=("${pkgname%-git}::git+$url.git")
@@ -51,7 +50,7 @@ pkgver() {
 }
 
 build() {
-    cmake -B "build" -S "${pkgname%-git}" -G Ninja -DCMAKE_BUILD_TYPE=None -Wno-dev
+    cmake -B "build" -S "${pkgname%-git}" -G Ninja -DCMAKE_BUILD_TYPE=None
     cmake --build "build"
 
     for size in 16 22 24 32 36 48 64 72 96 128 256 512; do

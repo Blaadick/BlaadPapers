@@ -8,7 +8,7 @@ find_package(imageinfo REQUIRED CONFIG)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(FFmpeg REQUIRED IMPORTED_TARGET libavformat libavcodec libavutil libswscale)
 
-add_library(shared STATIC ${SOURCES})
+add_library(shared OBJECT ${SOURCES})
 target_sources(shared PUBLIC FILE_SET CXX_MODULES BASE_DIRS include FILES ${MODULES})
 target_link_libraries(shared PUBLIC
     BSU::bsu
@@ -18,12 +18,10 @@ target_link_libraries(shared PUBLIC
     PkgConfig::FFmpeg
 )
 
-if(WIN32)
+if(MINGW AND CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
+    target_link_libraries(shared INTERFACE stdc++exp)
     # TODO Remove when MinGW GCC emits COMDAT for local statics of inline functions from modules
-    target_link_options(shared PUBLIC -Wl,--allow-multiple-definition)
-else()
-    # TODO Remove when Qt stops adding it: matches Qt's flag so the GUI reuses the std and blaadpapers BMIs instead of rebuilding them
-    target_compile_options(shared PUBLIC -mno-direct-extern-access)
+    target_link_options(shared INTERFACE "LINKER:--allow-multiple-definition")
 endif()
 
 target_compile_definitions(shared PUBLIC

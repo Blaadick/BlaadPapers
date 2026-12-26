@@ -4,10 +4,7 @@
 module;
 
 #include <stdlib.h>
-
-extern "C" {
-    #include <libavformat/avformat.h>
-}
+#include "Avformat.hpp"
 
 export module blaadpapers:Ffmpeg;
 

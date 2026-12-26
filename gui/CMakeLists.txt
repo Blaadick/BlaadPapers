@@ -6,7 +6,10 @@ file(GLOB_RECURSE ICONS RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} CONFIGURE_DEPENDS r
 find_package(Qt6 REQUIRED COMPONENTS QuickControls2 Concurrent Svg Multimedia LinguistTools)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(VIPS REQUIRED IMPORTED_TARGET vips-cpp)
-set_target_properties(PkgConfig::VIPS PROPERTIES INTERFACE_COMPILE_OPTIONS "")
+
+# TODO Remove when Qt stops adding it: matches Qt's flag so the GUI reuses the std and blaadpapers BMIs instead of rebuilding them
+get_property(QT_PLATFORM_OPTIONS TARGET Qt6::Platform PROPERTY INTERFACE_COMPILE_OPTIONS)
+target_compile_options(shared PUBLIC "$<$<COMPILE_LANGUAGE:CXX>:${QT_PLATFORM_OPTIONS};${VIPS_CFLAGS_OTHER}>")
 
 qt_standard_project_setup(REQUIRES 6.12 I18N_SOURCE_LANGUAGE en_US I18N_TRANSLATED_LANGUAGES be de en_GB es fr it ja ko pl pt_BR ru tr uk zh_CN)
 qt_add_executable(blaadpapers WIN32 ${SOURCES} ${HEADERS})
