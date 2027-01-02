@@ -3,6 +3,11 @@
 
 module cli;
 
+import std;
+import :CountOption;
+import :Flag;
+import :Option;
+
 CountOption::CountOption(
     sptr<WallpaperRepository> wallpaperRepository,
     sptr<util::Logger> logger

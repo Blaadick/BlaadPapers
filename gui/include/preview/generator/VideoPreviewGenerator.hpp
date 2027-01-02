@@ -5,6 +5,8 @@
 
 #include "PreviewGenerator.hpp"
 
+import blaadpapers;
+
 class VideoPreviewGenerator final : public PreviewGenerator {
 public:
     explicit VideoPreviewGenerator(sptr<ShellExecutor> shellExecutor);

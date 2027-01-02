@@ -2,8 +2,9 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include <vips/vips8>
-
 #include "preview/generator/PicturePreviewGenerator.hpp"
+
+import std;
 
 using namespace vips;
 

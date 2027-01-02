@@ -2,11 +2,12 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #ifdef _WIN32
-#include <stdlib.h>
+#include <cstdlib>
 #include <windows.h>
 #endif
-
 #include "logger/GuiLogger.hpp"
+
+import std;
 
 using namespace std::chrono;
 

@@ -3,8 +3,8 @@
 
 export module cli:InfoOption;
 
-import blaadpapers;
 import std;
+import blaadpapers;
 import :Flag;
 import :Option;
 

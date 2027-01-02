@@ -3,8 +3,8 @@
 
 export module cli:CliLogger;
 
-import blaadpapers;
 import std;
+import blaadpapers;
 
 export namespace util {
     class CliLogger final : public Logger {

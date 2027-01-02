@@ -3,7 +3,9 @@
 
 module;
 
-#include <stdlib.h>
+#ifdef _WIN32
+#include <cstdlib>
+#endif
 #include <curl/curl.h>
 
 export module blaadpapers:Uri;

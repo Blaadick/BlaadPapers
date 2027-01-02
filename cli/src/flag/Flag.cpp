@@ -3,7 +3,9 @@
 
 module cli;
 
+import std;
 import yyjson;
+import :Flag;
 
 auto Flag::isShortFlag(const std::string_view string) -> bool {
     return string.starts_with('-') && string.length() == 2;

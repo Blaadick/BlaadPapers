@@ -4,6 +4,7 @@
 module blaadpapers;
 
 import std;
+import :DefaultWallpaper;
 import :PathUtils;
 
 // TODO Move into custom renderer

@@ -3,8 +3,8 @@
 
 #pragma once
 
-import blaadpapers;
 import std;
+import blaadpapers;
 
 class PreviewGenerator {
 public:

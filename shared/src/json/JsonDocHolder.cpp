@@ -4,6 +4,7 @@
 module blaadpapers;
 
 import yyjson;
+import :JsonDocHolder;
 
 JsonDocHolder::JsonDocHolder(yyjson_doc* doc) : doc(doc) {}
 

@@ -4,12 +4,19 @@
 #pragma once
 
 #include <QAbstractListModel>
+#include <QByteArray>
 #include <QFuture>
+#include <QHash>
+#include <QList>
 #include <QString>
+#include <QStringList>
 #include <QThreadPool>
 #include <QUrl>
 #include <QVariant>
-#include "preview/PreviewManager.hpp"
+
+import blaadpapers;
+
+class PreviewManager;
 
 // TODO Split & refactor
 class WallpapersModel final : public QAbstractListModel {

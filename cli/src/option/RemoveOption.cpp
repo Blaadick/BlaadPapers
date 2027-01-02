@@ -3,6 +3,11 @@
 
 module cli;
 
+import std;
+import :Flag;
+import :Option;
+import :RemoveOption;
+
 RemoveOption::RemoveOption(
     sptr<WallpaperRepository> wallpaperRepository,
     sptr<util::Logger> logger

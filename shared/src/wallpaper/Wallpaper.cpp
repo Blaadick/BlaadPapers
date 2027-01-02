@@ -3,6 +3,9 @@
 
 module blaadpapers;
 
+import std;
+import :Wallpaper;
+
 auto Wallpaper::getFilePath() const noexcept -> const std::filesystem::path& {
     return filePath;
 }

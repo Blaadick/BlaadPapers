@@ -1,37 +1,33 @@
 // Copyright (C) 2026-2027 Blaadick
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-#include <QAbstractListModel>
 #include <QCommandLineParser>
 #include <QFile>
-#include <QFuture>
+#include <QGuiApplication>
+#include <QIcon>
 #include <QLoggingCategory>
-#include <QObject>
 #include <QQmlApplicationEngine>
 #include <QQmlContext>
 #include <QQuickWindow>
-#include <QString>
+#include <QStringList>
 #include <QStyleHints>
+#include <QSurfaceFormat>
+#include <QThread>
 #include <QThreadPool>
-#include <QUrl>
-#include <QVariant>
-#include <stdlib.h>
 #include <vips/vips8>
-
-extern "C" {
-    #include <libavutil/log.h>
-}
-
 #include "logger/GuiLogger.hpp"
 #include "model/ClipboardModel.hpp"
 #include "model/ConfigModel.hpp"
 #include "model/StatusModel.hpp"
 #include "model/WallpapersModel.hpp"
+#include "preview/PreviewManager.hpp"
 #include "preview/generator/PicturePreviewGenerator.hpp"
 #include "preview/generator/VideoPreviewGenerator.hpp"
 
+import std;
+import blaadpapers;
+
 auto main(int argc, char* argv[]) -> int {
-    av_log_set_level(AV_LOG_ERROR);
     QLoggingCategory::setFilterRules("qt.multimedia.*.info=false");
 
     vips_init(argv[0]);

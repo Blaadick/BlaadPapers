@@ -8,7 +8,7 @@ module;
 #include <sys/un.h>
 #include <unistd.h>
 #elif _WIN32
-#include <stdlib.h>
+#include <cstdlib>
 #include <windows.h>
 #endif
 
@@ -17,9 +17,14 @@ module blaadpapers;
 import bsu;
 import std;
 import yyjson;
+import :Config;
 import :PathUtils;
 import :PictureWallpaper;
+import :Pointers;
+import :ShellExecutor;
 import :Uri;
+import :Wallpaper;
+import :WallpaperRepository;
 
 WallpaperRepository::WallpaperRepository(
     sptr<Config> config,

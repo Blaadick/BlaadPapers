@@ -3,8 +3,8 @@
 
 export module cli:CliExecutor;
 
-import blaadpapers;
 import std;
+import blaadpapers;
 import :DeeplinkHandler;
 import :Flag;
 import :Option;

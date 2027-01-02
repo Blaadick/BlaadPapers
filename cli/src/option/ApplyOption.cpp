@@ -3,6 +3,11 @@
 
 module cli;
 
+import std;
+import :ApplyOption;
+import :Flag;
+import :Option;
+
 ApplyOption::ApplyOption(
     sptr<WallpaperRepository> wallpaperRepository,
     sptr<util::Logger> logger

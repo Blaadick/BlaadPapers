@@ -1,6 +1,7 @@
 // Copyright (C) 2025-2027 Blaadick
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+import QtQml.Models
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Dialogs

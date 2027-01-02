@@ -3,7 +3,11 @@
 
 module blaadpapers;
 
+import std;
+import :FileFetcher;
+import :Fetcher;
 import :PathUtils;
+import :Uri;
 
 namespace fs = std::filesystem;
 

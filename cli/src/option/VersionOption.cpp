@@ -5,7 +5,10 @@ module cli;
 
 import std;
 import yyjson;
+import :Flag;
 import :Flags;
+import :Option;
+import :VersionOption;
 
 VersionOption::VersionOption(sptr<util::Logger> logger) : Option("Shows program version"), logger(std::move(logger)) {}
 

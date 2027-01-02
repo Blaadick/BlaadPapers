@@ -3,9 +3,13 @@
 
 module blaadpapers;
 
+import std;
 import yyjson;
 import :JsonArr;
+import :JsonDocHolder;
 import :JsonError;
+import :JsonObj;
+import :Pointers;
 
 JsonObj::JsonObj(sptr<JsonDocHolder> doc, yyjson_val* root) : doc(std::move(doc)), root(root) {}
 

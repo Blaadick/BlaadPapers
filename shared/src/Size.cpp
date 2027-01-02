@@ -3,7 +3,9 @@
 
 module blaadpapers;
 
+import std;
 import yyjson;
+import :Size;
 
 auto Size::operator*(const int& number) const -> Size {
     return Size(width * number, height * number);

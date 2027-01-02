@@ -3,9 +3,16 @@
 
 module blaadpapers;
 
+import std;
+import :Config;
 import :FileType;
 import :ImageUtils;
 import :PictureWallpaper;
+import :PictureWallpaperLoader;
+import :Pointers;
+import :Wallpaper;
+import :WallpaperData;
+import :WallpaperLoader;
 
 namespace fs = std::filesystem;
 

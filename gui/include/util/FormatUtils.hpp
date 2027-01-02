@@ -3,10 +3,10 @@
 
 #pragma once
 
-#include <QString>
+#include <QStringList>
 
-import blaadpapers;
 import std;
+import blaadpapers;
 
 namespace util {
     inline auto getFormatString(const std::unordered_set<const file::FileType*>& formats) -> QString {

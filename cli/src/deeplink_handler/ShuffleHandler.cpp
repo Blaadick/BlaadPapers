@@ -4,6 +4,8 @@
 module cli;
 
 import std;
+import blaadpapers;
+import :ShuffleHandler;
 
 ShuffleHandler::ShuffleHandler(sptr<WallpaperRepository> wallpaperRepository) : wallpaperRepository(std::move(wallpaperRepository)) {}
 

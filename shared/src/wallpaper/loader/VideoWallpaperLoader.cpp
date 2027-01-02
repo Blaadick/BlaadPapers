@@ -3,9 +3,16 @@
 
 module blaadpapers;
 
-import :Ffmpeg;
+import std;
+import :Config;
 import :FileType;
+import :Ffmpeg;
+import :Pointers;
 import :VideoWallpaper;
+import :VideoWallpaperLoader;
+import :Wallpaper;
+import :WallpaperData;
+import :WallpaperLoader;
 
 namespace fs = std::filesystem;
 

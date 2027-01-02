@@ -3,7 +3,11 @@
 
 module blaadpapers;
 
+import std;
+import :FetchManager;
 import :Fetcher;
+import :Pointers;
+import :Uri;
 
 void FetchManager::addFetcher(std::string scheme, uptr<Fetcher> fetcher) {
     fetchers.emplace(std::move(scheme), std::move(fetcher));

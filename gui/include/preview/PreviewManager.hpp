@@ -5,6 +5,9 @@
 
 #include "generator/PreviewGenerator.hpp"
 
+import blaadpapers;
+import std;
+
 class PreviewManager final {
 public:
     explicit PreviewManager(sptr<util::Logger> logger);

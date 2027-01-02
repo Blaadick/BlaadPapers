@@ -4,6 +4,8 @@
 module cli;
 
 import std;
+import blaadpapers;
+import :ApplyHandler;
 
 ApplyHandler::ApplyHandler(
     sptr<WallpaperRepository> wallpaperRepository

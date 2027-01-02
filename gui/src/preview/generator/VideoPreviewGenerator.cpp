@@ -3,6 +3,8 @@
 
 #include "preview/generator/VideoPreviewGenerator.hpp"
 
+import std;
+
 VideoPreviewGenerator::VideoPreviewGenerator(
     sptr<ShellExecutor> shellExecutor
 ) : PreviewGenerator(file::mp4), shellExecutor(std::move(shellExecutor)) {}

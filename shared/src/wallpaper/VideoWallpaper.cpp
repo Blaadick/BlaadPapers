@@ -5,7 +5,10 @@ module blaadpapers;
 
 import std;
 import yyjson;
+import :Size;
 import :StringUtils;
+import :VideoWallpaper;
+import :Wallpaper;
 
 VideoWallpaper::VideoWallpaper(
     std::filesystem::path filePath,

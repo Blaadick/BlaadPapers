@@ -5,8 +5,8 @@
 
 #include "model/StatusModel.hpp"
 
-import blaadpapers;
 import std;
+import blaadpapers;
 
 namespace util {
     class GuiLogger final : public Logger {

@@ -4,6 +4,9 @@
 module blaadpapers;
 
 import std;
+import :Pointers;
+import :TagRepository;
+import :Wallpaper;
 
 auto TagRepository::getTaggedWallpaper(const std::string& tag) const -> std::unordered_set<sptr<Wallpaper>> {
     auto it = tagsToWallpapers.find(tag);

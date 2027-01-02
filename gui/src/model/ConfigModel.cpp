@@ -5,10 +5,10 @@
 #include <QLocale>
 #include <QSettings>
 #include <QTranslator>
-#include <QVariant>
 #include "model/ConfigModel.hpp"
 
 import std;
+import blaadpapers;
 
 namespace {
     auto toQStringList(const std::vector<std::string>& strings) -> QStringList {

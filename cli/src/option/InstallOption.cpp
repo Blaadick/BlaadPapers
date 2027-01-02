@@ -3,8 +3,10 @@
 
 module cli;
 
-import blaadpapers;
 import std;
+import :Flag;
+import :InstallOption;
+import :Option;
 
 namespace fs = std::filesystem;
 

@@ -3,7 +3,7 @@
 
 module;
 
-#include <stdlib.h>
+#include <cstdlib>
 #include "Avformat.hpp"
 
 export module blaadpapers:Ffmpeg;

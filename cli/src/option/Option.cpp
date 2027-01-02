@@ -3,6 +3,10 @@
 
 module cli;
 
+import std;
+import :Flag;
+import :Option;
+
 Option::Option(std::string description) : description(std::move(description)) {}
 
 auto Option::getDescription() const noexcept -> const std::string& {

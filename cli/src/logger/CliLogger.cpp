@@ -4,13 +4,14 @@
 module;
 
 #ifdef _WIN32
-#include <stdlib.h>
+#include <cstdlib>
 #include <windows.h>
 #endif
 
 module cli;
 
 import std;
+import :CliLogger;
 
 namespace util {
     CliLogger::CliLogger() {

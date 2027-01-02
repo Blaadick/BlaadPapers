@@ -4,7 +4,7 @@
 module;
 
 #ifdef _WIN32
-#include <stdlib.h>
+#include <cstdlib>
 #include <windows.h>
 #else
 #include <spawn.h>
@@ -15,7 +15,9 @@ module;
 module blaadpapers;
 
 import std;
+import :ShellExecutor;
 import :StringUtils;
+import :Wallpaper;
 
 namespace {
     auto isOverridden(const std::string_view var, std::span<const std::string> env) -> bool {

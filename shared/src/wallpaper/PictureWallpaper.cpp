@@ -5,7 +5,10 @@ module blaadpapers;
 
 import std;
 import yyjson;
+import :PictureWallpaper;
+import :Size;
 import :StringUtils;
+import :Wallpaper;
 
 PictureWallpaper::PictureWallpaper(
     std::filesystem::path filePath,

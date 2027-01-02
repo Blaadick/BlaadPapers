@@ -4,6 +4,7 @@
 #pragma once
 
 #include <QObject>
+#include <QString>
 
 class ClipboardModel final : public QObject {
     Q_OBJECT

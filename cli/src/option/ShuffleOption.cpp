@@ -3,8 +3,11 @@
 
 module cli;
 
-import blaadpapers;
+import std;
 import yyjson;
+import :Flag;
+import :Option;
+import :ShuffleOption;
 
 ShuffleOption::ShuffleOption(
     sptr<WallpaperRepository> wallpaperRepository,

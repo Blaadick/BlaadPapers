@@ -3,7 +3,6 @@
 
 #include <QClipboard>
 #include <QGuiApplication>
-
 #include "model/ClipboardModel.hpp"
 
 import blaadpapers;

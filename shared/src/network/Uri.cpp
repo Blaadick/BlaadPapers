@@ -4,6 +4,7 @@
 module blaadpapers;
 
 import std;
+import :Uri;
 
 // TODO Fix small links parsing issue
 // TODO Fix some unconventional assumptions (https://www.rfc-editor.org/info/rfc3986/)

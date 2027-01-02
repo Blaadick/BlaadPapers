@@ -5,7 +5,10 @@ module cli;
 
 import std;
 import yyjson;
+import :Flag;
 import :Flags;
+import :HelpOption;
+import :Option;
 
 HelpOption::HelpOption(
     const std::unordered_map<std::string, uptr<Option>>& options,

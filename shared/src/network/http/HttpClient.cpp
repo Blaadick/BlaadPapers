@@ -3,16 +3,20 @@
 
 module;
 
-#include <stdlib.h>
+#ifdef _WIN32
+#include <cstdlib>
+#endif
 #include <curl/curl.h>
 
 module blaadpapers;
 
 import std;
 import yyjson;
+import :HttpClient;
 import :JsonArr;
 import :JsonObj;
 import :PathUtils;
+import :Uri;
 
 namespace {
     using CurlHeaders = std::unique_ptr<curl_slist, decltype(&curl_slist_free_all)>;

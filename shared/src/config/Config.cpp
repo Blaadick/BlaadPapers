@@ -6,7 +6,12 @@ module blaadpapers;
 import bsu;
 import std;
 import yyjson;
+import :Config;
 import :JsonObj;
+import :Logger;
+import :PathUtils;
+import :Pointers;
+import :Wallpaper;
 
 namespace {
     constexpr auto secretsService = "blaadpapers";

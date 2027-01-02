@@ -7,9 +7,12 @@ module;
 
 module cli;
 
-import blaadpapers;
 import std;
+import blaadpapers;
+import :CliExecutor;
+import :Flag;
 import :Flags;
+import :Option;
 
 namespace {
     void printOptionHelpMessage(const Option& option, const std::string_view optionName, const util::Logger& logger) {

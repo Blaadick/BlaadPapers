@@ -4,6 +4,8 @@
 #pragma once
 
 #include <QObject>
+#include <QString>
+#include <string_view>
 
 class StatusModel final : public QObject {
     Q_OBJECT

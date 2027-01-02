@@ -1,11 +1,13 @@
 // Copyright (C) 2026-2027 Blaadick
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-#include <QScreen>
-
+#include <QGuiApplication>
 #include "preview/PreviewManager.hpp"
 #include "util/ScreenUtils.hpp"
 #include "util/ToString.hpp"
+
+import std;
+import blaadpapers;
 
 PreviewManager::PreviewManager(sptr<util::Logger> logger) : logger(std::move(logger)) {}
 

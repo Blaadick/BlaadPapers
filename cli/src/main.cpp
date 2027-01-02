@@ -1,9 +1,9 @@
 // Copyright (C) 2026-2027 Blaadick
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+import std;
 import blaadpapers;
 import cli;
-import std;
 
 auto main(int argc, char* argv[]) -> int {
     if(!std::filesystem::exists(DefaultWallpaper::defaultWallpaperFilePath())) {

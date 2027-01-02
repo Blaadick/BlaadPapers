@@ -5,7 +5,13 @@ module blaadpapers;
 
 import std;
 import yyjson;
+import :Config;
+import :FileType;
 import :JsonObj;
+import :Pointers;
+import :Wallpaper;
+import :WallpaperData;
+import :WallpaperLoader;
 
 WallpaperLoader::WallpaperLoader(
     sptr<Config> config,

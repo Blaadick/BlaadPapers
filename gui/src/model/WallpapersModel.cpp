@@ -1,15 +1,15 @@
 // Copyright (C) 2025-2027 Blaadick
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-#include <QAbstractListModel>
 #include <QSize>
-#include <QString>
 #include <QtConcurrentMap>
-#include <QThreadPool>
-#include <QVariant>
 #include "model/WallpapersModel.hpp"
+#include "preview/PreviewManager.hpp"
 #include "util/FormatExt.hpp"
 #include "util/FormatUtils.hpp"
+
+import std;
+import blaadpapers;
 
 WallpapersModel::WallpapersModel(
     sptr<WallpaperLoaderManager> wallpaperLoaderManager,

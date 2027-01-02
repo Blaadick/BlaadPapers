@@ -5,8 +5,8 @@
 
 #include <QScreen>
 
-import blaadpapers;
 import std;
+import blaadpapers;
 
 namespace util {
     constexpr auto getScreenAspectRatio(const QScreen* screen) -> Size {

@@ -3,8 +3,12 @@
 
 module cli;
 
+import std;
 import yyjson;
+import :Flag;
 import :Flags;
+import :InfoOption;
+import :Option;
 
 InfoOption::InfoOption(
     sptr<WallpaperRepository> wallpaperRepository,

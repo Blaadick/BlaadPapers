@@ -11,8 +11,10 @@ module;
 
 module cli;
 
-import blaadpapers;
 import std;
+import :Flag;
+import :Option;
+import :RunRendererOption;
 
 namespace fs = std::filesystem;
 

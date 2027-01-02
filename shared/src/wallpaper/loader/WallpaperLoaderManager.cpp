@@ -5,8 +5,15 @@ module blaadpapers;
 
 import std;
 import :Config;
+import :Logger;
 import :PathUtils;
+import :Pointers;
+import :ShellExecutor;
+import :Wallpaper;
+import :WallpaperData;
+import :WallpaperLoader;
 import :WallpaperRepository;
+import :WallpaperLoaderManager;
 
 namespace fs = std::filesystem;
 

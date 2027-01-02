@@ -3,8 +3,8 @@
 
 export module cli:Flags;
 
-import blaadpapers;
 import std;
+import blaadpapers;
 import :Flag;
 
 /**
