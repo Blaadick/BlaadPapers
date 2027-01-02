@@ -3,37 +3,44 @@
 
 export module blaadpapers;
 
-export import :Config;
-export import :DefaultWallpaper;
-export import :DownloadData;
-export import :Fetcher;
-export import :FetchManager;
-export import :Ffmpeg;
-export import :FileFetcher;
 export import :FileType;
-export import :HeaderResponse;
-export import :HttpClient;
-export import :HttpFetcher;
-export import :ImageUtils;
+export import :PathUtils;
+export import :Pointers;
+export import :Size;
+export import :StringUtils;
+
 export import :JsonArr;
 export import :JsonDocHolder;
 export import :JsonError;
 export import :JsonObj;
-export import :Logger;
-export import :PathUtils;
-export import :PictureWallpaper;
-export import :PictureWallpaperLoader;
-export import :Pointers;
-export import :ShellExecutor;
-export import :Size;
-export import :StringUtils;
-export import :TagRepository;
-export import :Uri;
+
+export import :Ffmpeg;
+export import :ImageUtils;
 export import :VideoData;
+
+export import :Logger;
+
+export import :ShellExecutor;
+
+export import :DownloadData;
+export import :Fetcher;
+export import :FileFetcher;
+export import :FetchManager;
+export import :HeaderResponse;
+export import :HttpClient;
+export import :HttpFetcher;
+export import :Uri;
+
+export import :Config;
+
+export import :DefaultWallpaper;
+export import :PictureWallpaper;
 export import :VideoWallpaper;
-export import :VideoWallpaperLoader;
 export import :Wallpaper;
 export import :WallpaperData;
+export import :WallpaperRepository;
+
+export import :PictureWallpaperLoader;
+export import :VideoWallpaperLoader;
 export import :WallpaperLoader;
 export import :WallpaperLoaderManager;
-export import :WallpaperRepository;
