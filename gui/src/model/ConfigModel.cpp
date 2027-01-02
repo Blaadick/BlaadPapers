@@ -1,4 +1,4 @@
-// Copyright (C) 2025-2026 Blaadick
+// Copyright (C) 2025-2027 Blaadick
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include <QDir>

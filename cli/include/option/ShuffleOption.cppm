@@ -1,4 +1,4 @@
-// Copyright (C) 2026 Blaadick
+// Copyright (C) 2026-2027 Blaadick
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 export module cli:ShuffleOption;
